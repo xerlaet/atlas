@@ -25,3 +25,6 @@ Zoom in to focus on tasks, zoom out when feeling lost to focus on yearly or core
 2. Plan for real not ideal
 3. Two minute rule
 4. Create pre-planned choices to eliminate decision fatigue
+
+- [Vim](/notes/vim) - Text editing and speed
+- [Stenography](/notes/stenography) - Ultimate keyboard design

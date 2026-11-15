@@ -8,7 +8,9 @@ tags:
 ## Science & Systems
 - [Math](/notes/math) - Logic and patterns
 - [Science](/notes/science) - The natural world
-- [Technology](/notes/technology) - Computation and engineering
+- [Computer Science](/notes/computer-science) - Computation, algorithms, and software
+- [Engineering](/notes/engineering) - Hardware, robotics, and control
+- [Artificial Intelligence](/notes/artificial-intelligence) - Logic, agents, and search paradigms
 
 ## People & Thought
 - [History](/notes/history) - Civilization and timelines

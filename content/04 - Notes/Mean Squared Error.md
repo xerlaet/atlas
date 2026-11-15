@@ -2,7 +2,9 @@
 ---
 
 $$
-\text{MSE}=E[(\hat{\theta }-\theta )^{2}]=\text{var}(\hat{\theta })+\text{bias}^{2}
+\operatorname{MSE}_\theta(\hat\theta)
+=E_\theta[(\hat\theta-\theta)^2]
+=\operatorname{Var}_\theta(\hat\theta)+\operatorname{Bias}_\theta(\hat\theta)^2
 $$
 
 Because MSE combines both, it's a good performance metric

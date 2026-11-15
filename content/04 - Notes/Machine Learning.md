@@ -20,6 +20,7 @@
 - [Neural Networks](/notes/neural-networks) - Learn features through gradient descent
 - [Decision Trees](/notes/decision-trees) - Recursive spatial partitioning
 - [k-Nearest Neighbors](/notes/k-nearest-neighbors) - Instance-based local distance matching
+- [k-Means Clustering](/notes/k-means-clustering) - Centroid-based clustering
 - [Naive Bayes](/notes/naive-bayes) - Simple Bayesian Classification
 
 ## Core Concepts

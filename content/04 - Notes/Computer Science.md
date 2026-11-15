@@ -1,4 +1,4 @@
-# Technology
+# Computer Science
 ---
 
 ## Architecture & Systems
@@ -6,12 +6,6 @@
 - [Digital Logic](/notes/digital-logic) - Circuits, gates, and FPGA design
 - [OS Concepts](/notes/os-concepts) - Kernels, memory, and file systems
 - [Linux](/notes/linux) - System administration and shells
-
-## Robotics & Control
-- [Robotics](/notes/robotics) - Foundations of autonomous machines
-- [Kinematics](/notes/kinematics) - Motion, Jacobians, and trajectories
-- [Robot Dynamics](/notes/robot-dynamics) - Forces and mass-spring-damper models
-- [Control Systems](/notes/control-systems) - PID and feedback loops
 
 ## Intelligence & Learning
 - [Artificial Intelligence](/notes/artificial-intelligence) - Logic, agents, and search paradigms
@@ -27,9 +21,5 @@
 
 ## Networks & Security
 - [Computer Networks](/notes/computer-networks) - Protocols and connectivity
-- [Cyber Security](/notes/cyber-security) - Protection and risk analysis
+- [Network Security](/notes/network-security) - Protection and risk analysis
 - [Database Design](/notes/database-design) - Structured data and SQL
-
-## Tools & Workflows
-- [Vim](/notes/vim) - Text editing and speed
-- [Stenography](/notes/stenography) - Ultimate keyboard design

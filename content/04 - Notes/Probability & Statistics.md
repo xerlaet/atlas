@@ -15,9 +15,9 @@ Statistics is [inductive](/notes/inductive-reasoning) (Data $\to$ Parameters)
 - [Probability Distributions](/notes/probability-distributions) - How probabilities are distributed
 
 ## Statistics
-- [Sampling and Study Design](/notes/sampling-and-study-design) - How to gather data properly
-- [Descriptive Statistics](/notes/descriptive-statistics) - How to summarize and visualize gathered data
-- [Statistical Inference](/notes/statistical-inference) - Estimate population quantities, quantify uncertainty, and test claims using sample data
+- [Sampling and Study Design](/notes/sampling-and-study-design) - How to sample data properly
+- [Descriptive Statistics](/notes/descriptive-statistics) - How to summarize and visualize sample data
+- [Statistical Inference](/notes/statistical-inference) - How to draw conclusions from sample data
 
 ## Computational Methods
 - [Stochastic Processes](/notes/stochastic-processes) - Systems of random variables through time
@@ -25,7 +25,3 @@ Statistics is [inductive](/notes/inductive-reasoning) (Data $\to$ Parameters)
 - [Monte Carlo Estimation](/notes/monte-carlo-estimation) - Algorithms for repeated random sampling
 
 [Bootstrapping](/notes/bootstrapping)
-
-
-
-> Exam 2 on Tuesday, Nov. 3.  It will cover Chapters 8, 9.1--9.3, 9.4.1--9.4.3, plus Bootstrap (10.3). The test has 20 multiple choice questions, and is closed book, closed notes. It will include a formula sheet.  I have posted a practice exam in eLearning.  You have unlimited attempts and please do the practice exam before the exam day, after which it will become unavailable.

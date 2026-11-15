@@ -13,3 +13,8 @@ flashcard_uid: dc8a4f70
 $$
 \text{F1 Score} = 2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
 $$
+
+Type I and Type II errors and inversely proportional
+$$
+\alpha =1-\beta 
+$$
