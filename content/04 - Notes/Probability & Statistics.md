@@ -23,5 +23,3 @@ Statistics is [inductive](/notes/inductive-reasoning) (Data $\to$ Parameters)
 - [Stochastic Processes](/notes/stochastic-processes) - Systems of random variables through time
 - [Markov Chains](/notes/markov-chains) - linked under stochastic processes
 - [Monte Carlo Estimation](/notes/monte-carlo-estimation) - Algorithms for repeated random sampling
-
-[Bootstrapping](/notes/bootstrapping)

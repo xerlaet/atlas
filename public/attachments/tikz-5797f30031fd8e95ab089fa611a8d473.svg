@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="434.224" height="105.033" viewBox="0 0 434.224 105.033">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="434.224pt" height="105.033pt" viewBox="0 0 434.224 105.033">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,7 +196,7 @@
 <use xlink:href="#glyph-1-6" x="217.072572" y="15.771"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-1" x="220.947" y="15.771"/>
+<use xlink:href="#glyph-0-1" x="220.945748" y="15.771"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-2-1" x="228.823" y="17.265"/>
@@ -237,7 +237,7 @@
 <use xlink:href="#glyph-4-3" x="197.27478" y="74.995"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-5-0" x="207.005" y="74.995"/>
+<use xlink:href="#glyph-5-0" x="207.006911" y="74.995"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-6-0" x="214.274" y="75.991"/>
@@ -246,7 +246,7 @@
 <use xlink:href="#glyph-7-0" x="220.473" y="74.995"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-5-0" x="229.688" y="74.995"/>
+<use xlink:href="#glyph-5-0" x="229.685079" y="74.995"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-6-1" x="236.956" y="75.991"/>

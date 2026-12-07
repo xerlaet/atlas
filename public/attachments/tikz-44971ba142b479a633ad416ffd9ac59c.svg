@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.673" height="207.476" viewBox="0 0 319.673 207.476">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.673pt" height="207.476pt" viewBox="0 0 319.673 207.476">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,13 +149,13 @@
 <mask id="mask-13">
 <use xlink:href="#source-383"/>
 </mask>
-<image id="source-410" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAABxSURBVDiN7ZQ7DoBACAUH4/2vjIUaH+xHY6IVVBt28oBmDAAcACOVtlfPv8poLX2wU89J01Fpz9g2bU4v+mLPIoss8hUZRPL39Gixg2zscZMZQ5IYT7IN9UtaHojsMAcLsZKlrO+vAZkWM8YkjXN1zAZXURk/bp2v+AAAAABJRU5ErkJggg=="/>
+<image id="source-448" x="0" y="0" width="41" height="38" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAmCAAAAAB8Xe3/AAAAAmJLR0QA/4ePzL8AAABxSURBVDiN7ZQ7DoBACAUH4/2vjIUaH+xHY6IVVBt28oBmDAAcACOVtlfPv8poLX2wU89J01Fpz9g2bU4v+mLPIoss8hUZRPL39Gixg2zscZMZQ5IYT7IN9UtaHojsMAcLsZKlrO+vAZkWM8YkjXN1zAZXURk/bp2v+AAAAABJRU5ErkJggg=="/>
 <mask id="mask-14">
-<use xlink:href="#source-410"/>
+<use xlink:href="#source-448"/>
 </mask>
-<image id="source-437" x="0" y="0" width="32" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAnCAAAAABLFBWQAAAAAmJLR0QA/4ePzL8AAACaSURBVDiNvVRBDoAgDFsX///leRCyDVdATdwFQ0tbFhkklrUVvoUCTgAyjMBEIlimOxslHhha485SgiN+1OebiY6yYykN0GS4ArqCUUq3mJZ1Qh1BRHThsHXNeeGzxdGVXiv8QaDpnlrQfq1bvf3LMQ+ddFnErgzxxd4iKPcPT4+kMBHk5487Xk2EhI8TJs0LFGdi/rSMHN8+AWC7JEBywIsJAAAAAElFTkSuQmCC"/>
+<image id="source-456" x="0" y="0" width="32" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAnCAAAAABLFBWQAAAAAmJLR0QA/4ePzL8AAACaSURBVDiNvVRBDoAgDFsX///leRCyDVdATdwFQ0tbFhkklrUVvoUCTgAyjMBEIlimOxslHhha485SgiN+1OebiY6yYykN0GS4ArqCUUq3mJZ1Qh1BRHThsHXNeeGzxdGVXiv8QaDpnlrQfq1bvf3LMQ+ddFnErgzxxd4iKPcPT4+kMBHk5487Xk2EhI8TJs0LFGdi/rSMHN8+AWC7JEBywIsJAAAAAElFTkSuQmCC"/>
 <mask id="mask-15">
-<use xlink:href="#source-437"/>
+<use xlink:href="#source-456"/>
 </mask>
 <image id="source-464" x="0" y="0" width="26" height="39" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAnCAAAAAA0xQdhAAAAAmJLR0QA/4ePzL8AAACdSURBVDiNhZPLFsAwBESN///n6SKCJqPNojg3SD1gcRgSYSG0BEFpG7GuN2+EhXJiIL9I6n6RtNwusm2nTcdHMiAk0kF/A0o3vMv6Tsimj+jgEIlQ4n4E8qOZ6nKwzHpCHA/uHPefckY5HKAo0WKy8piRbSQ6Ul0evb7QMG+zF/REsbxkSBlwbYiaqNgdLNk2KVcUFPOxLrXK84j8ACEZKToBUvMpAAAAAElFTkSuQmCC"/>
 <mask id="mask-16">
@@ -174,10 +174,10 @@
 <use xlink:href="#glyph-0-0" x="60.888" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-1-0" x="65.869" y="199.175"/>
+<use xlink:href="#glyph-1-0" x="65.8693" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-1" x="68.636" y="199.175"/>
+<use xlink:href="#glyph-0-1" x="68.63691" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-2" x="113.088" y="199.175"/>
@@ -186,10 +186,10 @@
 <use xlink:href="#glyph-0-2" x="157.539" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-1-0" x="162.52" y="199.175"/>
+<use xlink:href="#glyph-1-0" x="162.5203" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-1" x="165.288" y="199.175"/>
+<use xlink:href="#glyph-0-1" x="165.28791" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-3" x="209.739" y="199.175"/>
@@ -198,10 +198,10 @@
 <use xlink:href="#glyph-0-3" x="254.19" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-1-0" x="259.172" y="199.175"/>
+<use xlink:href="#glyph-1-0" x="259.1713" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-1" x="261.939" y="199.175"/>
+<use xlink:href="#glyph-0-1" x="261.93891" y="199.175"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-4" x="306.391" y="199.175"/>
@@ -271,22 +271,16 @@
 <use xlink:href="#glyph-1-3" x="82.089" y="34.082"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-7" x="88.069" y="34.082"/>
+<use xlink:href="#glyph-0-7" x="88.068553" y="34.082"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-13" x="94.156" y="34.082"/>
+<use xlink:href="#glyph-2-13" x="94.153709" y="34.082"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-12" x="98.864253" y="34.082"/>
-<use xlink:href="#glyph-2-4" x="103.844565" y="34.082"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-14" x="106.601842" y="34.082"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-15" x="112.145084" y="34.082"/>
-</g>
-<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-16" x="116.562465" y="34.082"/>
+<use xlink:href="#glyph-2-12" x="98.861962" y="34.082"/>
+<use xlink:href="#glyph-2-4" x="103.842273" y="34.082"/>
+<use xlink:href="#glyph-2-14" x="106.609513" y="34.082"/>
+<use xlink:href="#glyph-2-15" x="112.142793" y="34.082"/>
+<use xlink:href="#glyph-2-16" x="116.570136" y="34.082"/>
 </g>
 </svg>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400.099" height="125.933" viewBox="0 0 400.099 125.933">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400.099pt" height="125.933pt" viewBox="0 0 400.099 125.933">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -357,16 +357,16 @@
 <use xlink:href="#glyph-2-5" x="82.272077" y="114.457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-3-0" x="90.104" y="114.457"/>
+<use xlink:href="#glyph-3-0" x="90.106779" y="114.457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-4-0" x="95.552" y="114.457"/>
+<use xlink:href="#glyph-4-0" x="95.556557" y="114.457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-3-1" x="99.136" y="114.457"/>
+<use xlink:href="#glyph-3-1" x="99.140427" y="114.457"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-4-1" x="104.359" y="114.457"/>
+<use xlink:href="#glyph-4-1" x="104.355285" y="114.457"/>
 </g>
 <path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 83.338594 -23.810844 L 107.151094 -23.810844 " transform="matrix(1, 0, 0, -1, 56.97, 88.404)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
@@ -401,13 +401,13 @@
 <use xlink:href="#glyph-3-0" x="237.026" y="115.391"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-4-0" x="242.474" y="115.391"/>
+<use xlink:href="#glyph-4-0" x="242.475778" y="115.391"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-3-1" x="246.058" y="115.391"/>
+<use xlink:href="#glyph-3-1" x="246.059648" y="115.391"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-4-1" x="251.282" y="115.391"/>
+<use xlink:href="#glyph-4-1" x="251.283473" y="115.391"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 301.164062 112.214844 C 301.164062 111.046875 300.21875 110.101562 299.050781 110.101562 C 297.882812 110.101562 296.9375 111.046875 296.9375 112.214844 C 296.9375 113.382812 297.882812 114.328125 299.050781 114.328125 C 300.21875 114.328125 301.164062 113.382812 301.164062 112.214844 Z M 301.164062 112.214844 "/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">

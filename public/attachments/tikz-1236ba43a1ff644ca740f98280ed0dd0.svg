@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.785" height="62.757" viewBox="0 0 211.785 62.757">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.785pt" height="62.757pt" viewBox="0 0 211.785 62.757">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -37,10 +37,10 @@
 <use xlink:href="#glyph-1-0" x="34.281" y="53.1"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-0" x="38.252" y="53.1"/>
+<use xlink:href="#glyph-2-0" x="38.252579" y="53.1"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-1-1" x="40.618" y="53.1"/>
+<use xlink:href="#glyph-1-1" x="40.618789" y="53.1"/>
 </g>
 <path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 121.765625 7.105469 C 121.765625 5.933594 120.8125 4.980469 119.640625 4.980469 C 118.464844 4.980469 117.515625 5.933594 117.515625 7.105469 C 117.515625 8.28125 118.464844 9.234375 119.640625 9.234375 C 120.8125 9.234375 121.765625 8.28125 121.765625 7.105469 Z M 121.765625 7.105469 "/>
 <path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 150.113281 7.105469 C 150.113281 5.933594 149.160156 4.980469 147.988281 4.980469 C 146.8125 4.980469 145.859375 5.933594 145.859375 7.105469 C 145.859375 8.28125 146.8125 9.234375 147.988281 9.234375 C 149.160156 9.234375 150.113281 8.28125 150.113281 7.105469 Z M 150.113281 7.105469 "/>
@@ -72,9 +72,9 @@
 <use xlink:href="#glyph-1-1" x="146.813" y="53.1"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-2-0" x="150.784" y="53.1"/>
+<use xlink:href="#glyph-2-0" x="150.784579" y="53.1"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-1-2" x="153.15" y="53.1"/>
+<use xlink:href="#glyph-1-2" x="153.150789" y="53.1"/>
 </g>
 </svg>
